@@ -1,4 +1,1 @@
-menu 1
-menu 1
-menu 1
-menu 1
+Sidebar Text: Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod tempor invidunt ut labore et dolore magna aliquyam erat, sed diam voluptua. 
